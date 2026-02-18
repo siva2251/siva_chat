@@ -1,0 +1,8 @@
+
+{
+  "name": "Gemini Chat Interface",
+  "description": "A high-fidelity recreation of a modern AI chat interface powered by Google's Gemini API, featuring a clean minimalist design, sidebar navigation, and streaming responses.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
